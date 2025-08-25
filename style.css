@@ -1,0 +1,715 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.front-page {
+    background-image: url(./Assets/artificial\ intelligence.jpg);
+    background-position: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgb(53, 53, 165);
+    width: 100vw;
+    height: 100vh;
+}
+
+.head {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.section {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.content {
+    width: 45%;
+    height: auto;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+.head > ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-right: 220px;
+    gap: 30px;
+}
+
+ul>li {
+    list-style: none;
+}
+
+ul>li>a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+button {
+    background-color: blue;
+    padding: 10px;
+    border: 0;
+    border-radius: 20%;
+}
+
+.heading1 {
+    font-size: xx-large;
+    color: rgb(233, 110, 16);
+}
+
+.heading2 {
+    font-size: xx-large;
+    display: flex;
+    gap: 10px;
+    color: rgb(31, 3, 102);
+}
+
+.heading3 {
+    font-size: large;
+    color: black;
+}
+
+.insta {
+    width: 25px;
+    height: 25px;
+    fill: palevioletred;
+}
+
+.twitter {
+    width: 25px;
+    height: 25px;
+    fill: palevioletred;
+}
+
+.linkedIn {
+    width: 25px;
+    height: 25px;
+    fill: palevioletred;
+}
+
+.Facebook {
+    width: 25px;
+    height: 25px;
+    fill: palevioletred;
+}
+
+.button2 {
+    background-color: blue;
+    padding: 10px;
+    border: 0;
+    border-radius: 25%;
+    display: flex;
+    align-items: center;
+}
+
+.button2 {
+    padding: 15px;
+    background-color: blue;
+    border: 0;
+    border-radius: 25%;
+    display: flex;
+    display: inline-block;
+    color: aliceblue;
+}
+
+.page {
+    margin-top: 30px;
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: white;
+}
+
+.bulb,
+.web,
+.target,
+.graph,
+.cloud,
+.files {
+    width: 50px;
+    height: 30px;
+    fill: rgb(0, 0, 255);
+}
+
+.section1,
+.section2,
+.section3,
+.section4,
+.section5,
+.section6 {
+    width: 400px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: white dotted 2px;
+    border-radius: 15%;
+}
+
+h3 {
+    color: rgb(2, 2, 124);
+}
+
+.section1 {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+}
+
+.section2 {
+    background-color: chartreuse;
+    display: flex;
+    flex-direction: column;
+}
+
+.section3 {
+    background-color: chocolate;
+    display: flex;
+    flex-direction: column;
+}
+
+.section4 {
+    background-color: crimson;
+    display: flex;
+    flex-direction: column;
+}
+
+.section5 {
+    background-color: darksalmon;
+    display: flex;
+    flex-direction: column;
+}
+
+.section6 {
+    background-color: gold;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-content {
+    text-align: center;
+}
+
+.header {
+    margin-top: 30px;
+    text-align: center;
+    width: 100%;
+    color: blue;
+}
+
+.sub-headings {
+    color: orangered;
+}
+
+.logo {
+    width: 35px;
+    height: 30px;
+    fill: blue;
+}
+
+.arrange {
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-image:url(Assets/isometric);
+    background-position: center;
+    background-size: 20%;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 600px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.internal1 {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    text-align: center;
+}
+
+.internal2 {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+.centre{
+    width: 300px;
+}
+
+.heading3 {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 15%;
+    gap: 40px;
+}
+
+.menu {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border: 0;
+}
+
+.menu>img {
+    width: 400px;
+    padding: 2px;
+}
+
+.page5 {
+    width: 100%;
+    height: auto;
+}
+
+.Container2 {
+    margin-top: 30px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.tick {
+    width: 40px;
+    height: 30px;
+    fill: grey;
+}
+
+.Button3 {
+    padding: 15px;
+    margin-left: 165px;
+    margin-top: 15px;
+    color: aliceblue;
+    border-radius: 10px;
+
+}
+
+.Basic {
+    width: 30%;
+    justify-content: start;
+    border: rgb(238, 207, 207) dotted;
+    padding: 10px;
+}
+
+.Standard {
+    width: 30%;
+    justify-content: center;
+    border: rgb(238, 207, 207) dotted;
+    padding: 10px;
+}
+
+.Premium {
+    width: 30%;
+    justify-content: end;
+    border: rgb(238, 207, 207) dotted;
+    padding: 10px;
+}
+
+.Article {
+    text-align: center;
+}
+
+.Weight {
+    font-size: x-large;
+    text-align: center;
+}
+
+.align {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.basic-svg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page6 {
+    width: 100%;
+    height: auto;
+}
+
+.People1,
+.People2,
+.People3 {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    /* border: grey dotted 2px; */
+}
+
+.Vin-Diesel,
+.Paul-Walker,
+.Dwayne-Johnson {
+    border-radius: 50%;
+    width: 95px;
+    height: 90px;
+}
+
+.Name1 {
+    padding: 10px;
+    color: blue;
+    font-size: x-large;
+}
+
+.Role1 {
+    padding: 10px;
+    color: grey;
+    font-size: large;
+}
+
+.stars {
+    padding: 5px;
+    width: 40px;
+    height: 35px;
+    fill: gold;
+}
+
+.open-quotes,
+.close-quotes {
+    width: 20px;
+    height: 20px;
+    fill: blue;
+}
+
+.Tabulation {
+    margin-top: 30px;
+    padding: 10px;
+    height: auto;
+    width: 100%;
+    display: flex;
+}
+
+.page7 {
+    background-image: url(./Assets/AI-Debouge-Tech-scaled.jpeg);
+    background-position: cover;
+}
+
+.Main-Context {
+    display: flex;
+    justify-content: space-around;
+}
+
+.Sub-Context1,
+.Sub-Context2,
+.Sub-Context3 {
+    width: 150px;
+    align-items: center;
+    text-align: center;
+}
+
+.Sub-Context1>h2,
+.Sub-Context2>h2,
+.Sub-Context3>h2 {
+    color: green;
+}
+
+.Sub-Context1,
+.Sub-Context2,
+.Sub-Context3>p {
+    color: aliceblue;
+}
+
+.Diagram {
+    width: 40px;
+    height: 40px;
+    fill: seagreen;
+}
+
+.page8 {
+    height: auto;
+    width: 100%;
+    padding: 20px;
+}
+
+.signs {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cars {
+    height: 55px;
+    width: 65px;
+    fill: blue;
+}
+
+.page9 {
+    height: auto;
+    width: 100%;
+}
+
+.Letty,
+.Jakob,
+.Mia {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.fast {
+    margin-top: 30px;
+    height: auto;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(206, 196, 196);
+}
+
+.Name2 {
+    padding: 10px;
+    text-align: center;
+    color: blue;
+    font-size: xx-large;
+}
+
+.Role2 {
+    padding: 10px;
+    text-align: center;
+    color: grey;
+    font-size: large;
+}
+
+.People4,
+.People5,
+.People6 {
+    width: 300px;
+    text-align: center;
+    padding: 10px;
+}
+
+.page10 {
+    width: 100%;
+    height: auto;
+    padding-top: 10px;
+}
+
+.Queries {
+    width: 100%;
+    height: auto;
+}
+
+.Question {
+    background-color: aliceblue;
+}
+
+.Question>article>h2 {
+    color: blue;
+    padding: 30px 0px 30px 0px;
+}
+
+.Question>article>p {
+    font-size: larger;
+}
+
+.Question1>h2 {
+    color: blue;
+    padding: 10px;
+}
+
+.arrow {
+    width: 40px;
+    height: 40px;
+    fill: blue;
+}
+
+.page11 {
+    width: 100%;
+    height: auto;
+    background-image: url(Assets/AI-Debouge-Tech-scaled.jpeg);
+    padding: 30px 0px 30px 0px;
+}
+
+.contents {
+    width: 100%;
+    height: auto;
+}
+
+.headline>h2 {
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+}
+
+.headline>p {
+    text-align: center;
+    color: orangered;
+    padding: 10px;
+}
+
+.click1 {
+    display: flex;
+    justify-content: center;
+}
+
+.page12 {
+    width: 100%;
+    height: auto;
+}
+
+.files1 {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+.blog1,
+.blog2,
+.blog3 {
+    text-align: center;
+}
+
+.blogimg {
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+}
+
+.little {
+    color: grey;
+    font-size: larger;
+    padding: 5px;
+}
+
+.Author {
+    color: grey;
+    font-size: large;
+    padding: 2px;
+}
+
+.Date {
+    font-size: medium;
+    color: grey;
+}
+
+.page13 {
+    width: 100%;
+    height: auto;
+}
+
+.context {
+    padding: 40px;
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.info {
+    height: auto;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+.submission {
+    height: auto;
+    width: 100%;
+    /* text-align: center; */
+    padding: 10px;
+}
+
+.page14 {
+    width: 100%;
+    height: auto;
+}
+.conclusion{
+    width: 100%;
+    height: auto;
+    background-image: url(Assets/background.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+
+}
+ .site-img1{
+    height: 70px;
+    width: 150px;
+    margin-right: auto;
+}
+.Container10{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.body1{
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    padding: 10px 30px 10px 10px ;
+}
+.details{
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body2,.body3 ,.body4{
+    display: flex;
+    flex-direction: column;
+}
+.passage{
+    align-items: center;
+    text-align: start;
+}
+.follow{
+    color: rgb(48, 136, 213);
+    text-align: center;
+}
+.body2 , .body3 , .body4{
+    width: 380px;
+    margin-top: 30px;
+}
+.body3 > ul {
+    display: flex;
+    flex-direction: column;
+}
+.zzz{
+    text-align: start;
+}
+.yyy{
+    text-align: start;
+}
+.xxx{
+    text-align: start;
+}
+.telegram{
+    height: 20px;
+    width: 20px;
+    fill: blue;
+}
